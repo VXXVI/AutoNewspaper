@@ -95142,6 +95142,1717 @@
      "bottom": 0.9596
     }
    ]
+  },
+  "光明日报\u00012026-12-11\u0001第12版\u0001第12版：国际新闻": {
+   "basis": "area",
+   "aspect_ratio": 0.7021,
+   "items": [
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32593.html",
+     "left": 0.7121,
+     "top": 0.0638,
+     "right": 1.0,
+     "bottom": 0.766
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32592.html",
+     "left": 0.0076,
+     "top": 0.0798,
+     "right": 0.6869,
+     "bottom": 0.4858
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32594.html",
+     "left": 0.0076,
+     "top": 0.5106,
+     "right": 0.6869,
+     "bottom": 0.7199
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32595.html",
+     "left": 0.0076,
+     "top": 0.7447,
+     "right": 0.6869,
+     "bottom": 1.0
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32596.html",
+     "left": 0.7121,
+     "top": 0.7943,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "光明日报\u00012026-12-11\u0001第10版\u0001第10版：综合新闻": {
+   "basis": "area",
+   "aspect_ratio": 0.7059,
+   "items": [
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32607.html",
+     "left": 0.0076,
+     "top": 0.0642,
+     "right": 0.2677,
+     "bottom": 0.3868
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32608.html",
+     "left": 0.2854,
+     "top": 0.0642,
+     "right": 0.5631,
+     "bottom": 0.3868
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32609.html",
+     "left": 0.5884,
+     "top": 0.0642,
+     "right": 1.0,
+     "bottom": 0.1622
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32610.html",
+     "left": 0.5884,
+     "top": 0.18,
+     "right": 1.0,
+     "bottom": 0.3547
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32611.html",
+     "left": 0.5884,
+     "top": 0.3725,
+     "right": 1.0,
+     "bottom": 0.5134
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32612.html",
+     "left": 0.0076,
+     "top": 0.4046,
+     "right": 0.5631,
+     "bottom": 0.5134
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32613.html",
+     "left": 0.0227,
+     "top": 0.5294,
+     "right": 0.4924,
+     "bottom": 1.0
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32614.html",
+     "left": 0.5076,
+     "top": 0.5348,
+     "right": 0.9899,
+     "bottom": 0.7611
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32615.html",
+     "left": 0.5051,
+     "top": 0.7665,
+     "right": 0.9924,
+     "bottom": 0.9964
+    }
+   ]
+  },
+  "光明日报\u00012026-12-11\u0001第01版\u0001第01版：头版": {
+   "basis": "area",
+   "aspect_ratio": 0.7021,
+   "items": [
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32624.html",
+     "left": 0.0076,
+     "top": 0.0124,
+     "right": 1.0,
+     "bottom": 0.6773
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32625.html",
+     "left": 0.0076,
+     "top": 0.695,
+     "right": 0.4899,
+     "bottom": 0.8528
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32626.html",
+     "left": 0.5152,
+     "top": 0.695,
+     "right": 1.0,
+     "bottom": 0.8528
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32627.html",
+     "left": 0.0076,
+     "top": 0.8688,
+     "right": 0.4899,
+     "bottom": 1.0
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32628.html",
+     "left": 0.5152,
+     "top": 0.8688,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "光明日报\u00012026-12-11\u0001第08版\u0001第08版：教科新闻": {
+   "basis": "area",
+   "aspect_ratio": 0.7071,
+   "items": [
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32633.html",
+     "left": 0.3737,
+     "top": 0.0625,
+     "right": 1.0,
+     "bottom": 0.2393
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32631.html",
+     "left": 0.0152,
+     "top": 0.0714,
+     "right": 0.3384,
+     "bottom": 0.3964
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32634.html",
+     "left": 0.3737,
+     "top": 0.2571,
+     "right": 0.7323,
+     "bottom": 0.5161
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32635.html",
+     "left": 0.7576,
+     "top": 0.2571,
+     "right": 1.0,
+     "bottom": 0.5161
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32632.html",
+     "left": 0.0177,
+     "top": 0.3982,
+     "right": 0.3384,
+     "bottom": 0.5054
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32637.html",
+     "left": 0.5051,
+     "top": 0.5357,
+     "right": 0.9899,
+     "bottom": 1.0
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32636.html",
+     "left": 0.0253,
+     "top": 0.5375,
+     "right": 0.4975,
+     "bottom": 0.9946
+    }
+   ]
+  },
+  "光明日报\u00012026-12-11\u0001第02版\u0001第02版：要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.7021,
+   "items": [
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32638.html",
+     "left": 0.0076,
+     "top": 0.0621,
+     "right": 0.4899,
+     "bottom": 0.4113
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32639.html",
+     "left": 0.5152,
+     "top": 0.8103,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "光明日报\u00012026-12-11\u0001第03版\u0001第03版：评论": {
+   "basis": "area",
+   "aspect_ratio": 0.7097,
+   "items": [
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32655.html",
+     "left": 0.0076,
+     "top": 0.0627,
+     "right": 0.6263,
+     "bottom": 0.4158
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32656.html",
+     "left": 0.6515,
+     "top": 0.0627,
+     "right": 1.0,
+     "bottom": 0.7509
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32657.html",
+     "left": 0.0076,
+     "top": 0.4427,
+     "right": 0.6263,
+     "bottom": 0.7527
+    },
+    {
+     "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32658.html",
+     "left": 0.0152,
+     "top": 0.7688,
+     "right": 0.4949,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001SC01\u0001SC01版：深圳观察": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188600.html",
+     "left": 0.0083,
+     "top": 0.0866,
+     "right": 0.9908,
+     "bottom": 0.4203
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188601.html",
+     "left": 0.0083,
+     "top": 0.4503,
+     "right": 0.5892,
+     "bottom": 0.97
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188602.html",
+     "left": 0.634,
+     "top": 0.4515,
+     "right": 0.9908,
+     "bottom": 0.97
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001SC02\u0001SC02版：深圳观察·专题": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188603.html",
+     "left": 0.0083,
+     "top": 0.0497,
+     "right": 0.9908,
+     "bottom": 0.5023
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188604.html",
+     "left": 0.0216,
+     "top": 0.5358,
+     "right": 0.9908,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001HC02\u0001HC02版：惠州观察·关注": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188608.html",
+     "left": 0.0083,
+     "top": 0.0439,
+     "right": 0.9908,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001HC04\u0001HC04版：惠州观察·专题": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188612.html",
+     "left": 0.0083,
+     "top": 0.403,
+     "right": 0.9908,
+     "bottom": 0.6697
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188613.html",
+     "left": 0.0083,
+     "top": 0.6824,
+     "right": 0.9908,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001HC01\u0001HC01版：惠州观察": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188614.html",
+     "left": 0.0315,
+     "top": 0.1005,
+     "right": 0.9759,
+     "bottom": 0.9861
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188615.html",
+     "left": 0.0232,
+     "top": 0.127,
+     "right": 0.1776,
+     "bottom": 0.6524
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001FC01\u0001FC01版：佛山观察": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188616.html",
+     "left": 0.0083,
+     "top": 0.0855,
+     "right": 0.9908,
+     "bottom": 0.5185
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188617.html",
+     "left": 0.0083,
+     "top": 0.5508,
+     "right": 0.9908,
+     "bottom": 0.9815
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001FC03\u0001FC03版：佛山观察·城事": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188620.html",
+     "left": 0.0083,
+     "top": 0.0416,
+     "right": 0.9908,
+     "bottom": 0.4896
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188621.html",
+     "left": 0.0,
+     "top": 0.5289,
+     "right": 0.9908,
+     "bottom": 0.9954
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001FC04\u0001FC04版：佛山观察·专题": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188622.html",
+     "left": 0.0083,
+     "top": 0.0508,
+     "right": 0.9676,
+     "bottom": 0.5104
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188623.html",
+     "left": 0.0083,
+     "top": 0.5404,
+     "right": 0.9908,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001GC02\u0001GC02版：广州观察·关注": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188637.html",
+     "left": 0.0083,
+     "top": 0.037,
+     "right": 0.9908,
+     "bottom": 0.5196
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188638.html",
+     "left": 0.0083,
+     "top": 0.545,
+     "right": 0.9908,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001GC04\u0001GC04版：广州观察·区势": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188641.html",
+     "left": 0.0083,
+     "top": 0.0462,
+     "right": 0.9925,
+     "bottom": 0.5277
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188642.html",
+     "left": 0.0083,
+     "top": 0.5473,
+     "right": 0.9908,
+     "bottom": 0.9919
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001DC02\u0001DC02版：东莞观察·关注": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188643.html",
+     "left": 0.0083,
+     "top": 0.0439,
+     "right": 0.9908,
+     "bottom": 0.56
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188644.html",
+     "left": 0.0,
+     "top": 0.5797,
+     "right": 0.9908,
+     "bottom": 0.9919
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001A07\u0001A07版：要闻": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188658.html",
+     "left": 0.0083,
+     "top": 0.045,
+     "right": 0.9908,
+     "bottom": 0.4134
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188659.html",
+     "left": 0.0083,
+     "top": 0.4353,
+     "right": 0.9908,
+     "bottom": 0.918
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188660.html",
+     "left": 0.0083,
+     "top": 0.94,
+     "right": 0.9908,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001A09\u0001A09版：广东": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188661.html",
+     "left": 0.0083,
+     "top": 0.045,
+     "right": 0.7916,
+     "bottom": 0.2206
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188667.html",
+     "left": 0.8232,
+     "top": 0.045,
+     "right": 0.9908,
+     "bottom": 0.2125
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188668.html",
+     "left": 0.8232,
+     "top": 0.2333,
+     "right": 0.9908,
+     "bottom": 0.4677
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188662.html",
+     "left": 0.0083,
+     "top": 0.2448,
+     "right": 0.7916,
+     "bottom": 0.4065
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188663.html",
+     "left": 0.0083,
+     "top": 0.4307,
+     "right": 0.3104,
+     "bottom": 0.7968
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188665.html",
+     "left": 0.3469,
+     "top": 0.4446,
+     "right": 0.795,
+     "bottom": 0.7806
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188669.html",
+     "left": 0.8232,
+     "top": 0.4885,
+     "right": 0.9908,
+     "bottom": 0.8834
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188666.html",
+     "left": 0.3469,
+     "top": 0.8083,
+     "right": 0.795,
+     "bottom": 0.9942
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188664.html",
+     "left": 0.0083,
+     "top": 0.821,
+     "right": 0.3104,
+     "bottom": 0.9942
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188670.html",
+     "left": 0.8232,
+     "top": 0.9042,
+     "right": 0.9908,
+     "bottom": 0.9931
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001A01\u0001A01版：要闻": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188681.html",
+     "left": 0.0083,
+     "top": 0.0196,
+     "right": 0.9908,
+     "bottom": 0.6259
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188682.html",
+     "left": 0.0083,
+     "top": 0.6513,
+     "right": 0.4813,
+     "bottom": 0.8568
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188683.html",
+     "left": 0.5178,
+     "top": 0.6513,
+     "right": 0.9908,
+     "bottom": 0.8568
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188684.html",
+     "left": 0.0083,
+     "top": 0.8857,
+     "right": 0.4813,
+     "bottom": 0.9781
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188685.html",
+     "left": 0.5178,
+     "top": 0.8857,
+     "right": 0.9908,
+     "bottom": 0.9781
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001A11\u0001A11版：广东·时事": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188693.html",
+     "left": 0.0083,
+     "top": 0.0508,
+     "right": 0.634,
+     "bottom": 0.2402
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188694.html",
+     "left": 0.6738,
+     "top": 0.0508,
+     "right": 0.9908,
+     "bottom": 0.3118
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188695.html",
+     "left": 0.0083,
+     "top": 0.2587,
+     "right": 0.634,
+     "bottom": 0.5254
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188696.html",
+     "left": 0.6738,
+     "top": 0.3303,
+     "right": 0.9908,
+     "bottom": 0.463
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188697.html",
+     "left": 0.6738,
+     "top": 0.4815,
+     "right": 0.9908,
+     "bottom": 0.9942
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188698.html",
+     "left": 0.1892,
+     "top": 0.5439,
+     "right": 0.634,
+     "bottom": 0.776
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188700.html",
+     "left": 0.0149,
+     "top": 0.5727,
+     "right": 0.1427,
+     "bottom": 0.6339
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188701.html",
+     "left": 0.0149,
+     "top": 0.6432,
+     "right": 0.1427,
+     "bottom": 0.7136
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188702.html",
+     "left": 0.0083,
+     "top": 0.7402,
+     "right": 0.1494,
+     "bottom": 0.9942
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188699.html",
+     "left": 0.1892,
+     "top": 0.8002,
+     "right": 0.634,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001A02\u0001A02版：要闻": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188709.html",
+     "left": 0.0083,
+     "top": 0.052,
+     "right": 0.9908,
+     "bottom": 0.3118
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188710.html",
+     "left": 0.0083,
+     "top": 0.3383,
+     "right": 0.6572,
+     "bottom": 0.9688
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188711.html",
+     "left": 0.6954,
+     "top": 0.3383,
+     "right": 0.9908,
+     "bottom": 0.9688
+    }
+   ]
+  },
+  "南方日报\u00012026-12-11\u0001A03\u0001A03版：要闻": {
+   "basis": "mapping",
+   "aspect_ratio": 0.72,
+   "items": [
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188712.html",
+     "left": 0.0083,
+     "top": 0.0566,
+     "right": 0.6705,
+     "bottom": 0.3822
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188715.html",
+     "left": 0.7004,
+     "top": 0.06,
+     "right": 0.9908,
+     "bottom": 0.2517
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188716.html",
+     "left": 0.7004,
+     "top": 0.2644,
+     "right": 0.9908,
+     "bottom": 0.9919
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188713.html",
+     "left": 0.005,
+     "top": 0.4018,
+     "right": 0.6672,
+     "bottom": 0.4734
+    },
+    {
+     "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188714.html",
+     "left": 0.005,
+     "top": 0.5035,
+     "right": 0.6705,
+     "bottom": 0.9942
+    }
+   ]
+  },
+  "羊城晚报\u00012026-12-11\u0001A01\u0001(A01 要闻)": {
+   "basis": "area",
+   "aspect_ratio": 0.7096,
+   "items": [
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775198.htm",
+     "left": 0.0225,
+     "top": 0.022,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775199.htm",
+     "left": 0.0225,
+     "top": 0.2026,
+     "right": 1.0,
+     "bottom": 0.5439
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775200.htm",
+     "left": 0.0225,
+     "top": 0.5639,
+     "right": 0.6146,
+     "bottom": 0.6457
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775201.htm",
+     "left": 0.5035,
+     "top": 0.5639,
+     "right": 1.0,
+     "bottom": 0.6257
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775202.htm",
+     "left": 0.7117,
+     "top": 0.6786,
+     "right": 1.0,
+     "bottom": 0.9641
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775203.htm",
+     "left": 0.0225,
+     "top": 0.6806,
+     "right": 0.6681,
+     "bottom": 0.8154
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775204.htm",
+     "left": 0.0225,
+     "top": 0.8483,
+     "right": 0.6681,
+     "bottom": 0.9731
+    }
+   ]
+  },
+  "羊城晚报\u00012026-12-11\u0001A02\u0001(A02) 要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.7086,
+   "items": [
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2975_775207.htm",
+     "left": 0.6042,
+     "top": 0.021,
+     "right": 0.9803,
+     "bottom": 0.0429
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2975_775208.htm",
+     "left": 0.0225,
+     "top": 0.0709,
+     "right": 1.0,
+     "bottom": 0.7445
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2975_775209.htm",
+     "left": 0.0225,
+     "top": 0.7745,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "羊城晚报\u00012026-12-11\u0001A03\u0001(A03) 要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.9875,
+   "items": [
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2976_775210.htm",
+     "left": 0.6042,
+     "top": 0.0292,
+     "right": 0.9803,
+     "bottom": 0.0598
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2976_775211.htm",
+     "left": 0.0225,
+     "top": 0.0987,
+     "right": 1.0,
+     "bottom": 0.484
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2976_775212.htm",
+     "left": 0.0225,
+     "top": 0.5438,
+     "right": 0.6521,
+     "bottom": 0.8122
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2976_775213.htm",
+     "left": 0.0225,
+     "top": 0.8512,
+     "right": 0.6521,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "羊城晚报\u00012026-12-11\u0001A04\u0001(A04) 2026中国数字文娱大会特别报道": {
+   "basis": "area",
+   "aspect_ratio": 0.7096,
+   "items": [
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2977_775196.htm",
+     "left": 0.5837,
+     "top": 0.0279,
+     "right": 0.9789,
+     "bottom": 0.0489
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2977_775197.htm",
+     "left": 0.0225,
+     "top": 0.0549,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "羊城晚报\u00012026-12-11\u0001A07\u0001(A07) 专题;广告": {
+   "basis": "area",
+   "aspect_ratio": 0.7131,
+   "items": [
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2980_775117.htm",
+     "left": 0.6034,
+     "top": 0.0221,
+     "right": 0.9789,
+     "bottom": 0.0441
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2980_775118.htm",
+     "left": 0.0225,
+     "top": 0.0712,
+     "right": 1.0,
+     "bottom": 0.5216
+    },
+    {
+     "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2980_775119.htm",
+     "left": 0.0295,
+     "top": 0.5466,
+     "right": 0.9944,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "中国教育报\u00012026-12-11\u0001第01版\u0001第01版 : 要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.7103,
+   "items": [
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144740_20093161.htm",
+     "left": 0.0141,
+     "top": 0.1499,
+     "right": 0.9845,
+     "bottom": 0.6733
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144740_20093162.htm",
+     "left": 0.0141,
+     "top": 0.6883,
+     "right": 0.488,
+     "bottom": 0.8062
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144740_20093163.htm",
+     "left": 0.512,
+     "top": 0.6883,
+     "right": 0.9845,
+     "bottom": 0.8501
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144740_20093164.htm",
+     "left": 0.0141,
+     "top": 0.8302,
+     "right": 0.488,
+     "bottom": 0.995
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144740_20093165.htm",
+     "left": 0.5176,
+     "top": 0.8551,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "中国教育报\u00012026-12-11\u0001第02版\u0001第02版 : 评论·观察": {
+   "basis": "area",
+   "aspect_ratio": 0.6861,
+   "items": [
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093167.htm",
+     "left": 0.7712,
+     "top": 0.0533,
+     "right": 1.0,
+     "bottom": 0.7315
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093166.htm",
+     "left": 0.0144,
+     "top": 0.0642,
+     "right": 0.741,
+     "bottom": 0.4097
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093168.htm",
+     "left": 0.2288,
+     "top": 0.4393,
+     "right": 0.741,
+     "bottom": 0.7335
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093169.htm",
+     "left": 0.0144,
+     "top": 0.4501,
+     "right": 0.1986,
+     "bottom": 1.0
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093170.htm",
+     "left": 0.2288,
+     "top": 0.7542,
+     "right": 1.0,
+     "bottom": 0.997
+    }
+   ]
+  },
+  "中国教育报\u00012026-12-11\u0001第03版\u0001第03版 : 新闻·要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.6861,
+   "items": [
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093171.htm",
+     "left": 0.0144,
+     "top": 0.0484,
+     "right": 0.6576,
+     "bottom": 0.3574
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093172.htm",
+     "left": 0.6892,
+     "top": 0.0642,
+     "right": 1.0,
+     "bottom": 0.2537
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093173.htm",
+     "left": 0.6892,
+     "top": 0.2655,
+     "right": 1.0,
+     "bottom": 0.4205
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093174.htm",
+     "left": 0.0144,
+     "top": 0.3751,
+     "right": 0.659,
+     "bottom": 0.5834
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093175.htm",
+     "left": 0.6892,
+     "top": 0.4353,
+     "right": 1.0,
+     "bottom": 0.7196
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093176.htm",
+     "left": 0.0144,
+     "top": 0.5943,
+     "right": 0.6561,
+     "bottom": 0.7641
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093177.htm",
+     "left": 0.6892,
+     "top": 0.7315,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093178.htm",
+     "left": 0.0144,
+     "top": 0.7799,
+     "right": 0.6576,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "中国教育报\u00012026-12-11\u0001第04版\u0001第04版 : 文化周末": {
+   "basis": "area",
+   "aspect_ratio": 0.6945,
+   "items": [
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144743_20093273.htm",
+     "left": 0.0143,
+     "top": 0.0567,
+     "right": 0.639,
+     "bottom": 0.602
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144743_20093274.htm",
+     "left": 0.6576,
+     "top": 0.0647,
+     "right": 0.9957,
+     "bottom": 0.5075
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144743_20093275.htm",
+     "left": 0.6605,
+     "top": 0.5045,
+     "right": 1.0,
+     "bottom": 0.9274
+    },
+    {
+     "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144743_20093276.htm",
+     "left": 0.0143,
+     "top": 0.607,
+     "right": 0.639,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "湛江日报\u00012026-12-11\u0001第02版\u0001第2版：新闻+ 要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.6222,
+   "items": [
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098828.htm",
+     "left": 0.006,
+     "top": 0.0648,
+     "right": 0.7798,
+     "bottom": 0.3778
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098829.htm",
+     "left": 0.8155,
+     "top": 0.0648,
+     "right": 1.0,
+     "bottom": 0.2685
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098830.htm",
+     "left": 0.8095,
+     "top": 0.287,
+     "right": 1.0,
+     "bottom": 0.4685
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098831.htm",
+     "left": 0.0089,
+     "top": 0.3944,
+     "right": 0.7768,
+     "bottom": 0.6685
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098832.htm",
+     "left": 0.8155,
+     "top": 0.487,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098833.htm",
+     "left": 0.0149,
+     "top": 0.6926,
+     "right": 0.7679,
+     "bottom": 0.9926
+    }
+   ]
+  },
+  "湛江日报\u00012026-12-11\u0001A01\u0001第A01版：要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.612,
+   "items": [
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098837.htm",
+     "left": 0.8363,
+     "top": 0.0601,
+     "right": 0.9702,
+     "bottom": 0.0838
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098838.htm",
+     "left": 0.0089,
+     "top": 0.1148,
+     "right": 0.997,
+     "bottom": 0.6412
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098839.htm",
+     "left": 0.006,
+     "top": 0.6648,
+     "right": 0.997,
+     "bottom": 0.8142
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098840.htm",
+     "left": 0.006,
+     "top": 0.8342,
+     "right": 0.375,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098841.htm",
+     "left": 0.4107,
+     "top": 0.8342,
+     "right": 0.7798,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098842.htm",
+     "left": 0.8155,
+     "top": 0.8379,
+     "right": 1.0,
+     "bottom": 0.9763
+    }
+   ]
+  },
+  "湛江日报\u00012026-12-11\u0001A03\u0001第A03版：新闻+ 本地": {
+   "basis": "area",
+   "aspect_ratio": 0.6131,
+   "items": [
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098857.htm",
+     "left": 0.006,
+     "top": 0.0639,
+     "right": 0.1964,
+     "bottom": 0.4033
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098858.htm",
+     "left": 0.2173,
+     "top": 0.0639,
+     "right": 1.0,
+     "bottom": 0.6077
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098860.htm",
+     "left": 0.006,
+     "top": 0.4617,
+     "right": 0.1935,
+     "bottom": 0.6569
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098861.htm",
+     "left": 0.2202,
+     "top": 0.6277,
+     "right": 1.0,
+     "bottom": 0.8303
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098862.htm",
+     "left": 0.006,
+     "top": 0.677,
+     "right": 0.1935,
+     "bottom": 0.8303
+    },
+    {
+     "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098864.htm",
+     "left": 0.5089,
+     "top": 0.854,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第01版\u000101版：要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.6947,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195800.html",
+     "left": 0.0076,
+     "top": 0.014,
+     "right": 1.0,
+     "bottom": 0.6649
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195801.html",
+     "left": 0.0076,
+     "top": 0.6825,
+     "right": 0.4899,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195802.html",
+     "left": 0.5177,
+     "top": 0.6825,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第02版\u000102版：要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195804.html",
+     "left": 0.7778,
+     "top": 0.0508,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195803.html",
+     "left": 0.0076,
+     "top": 0.0525,
+     "right": 0.75,
+     "bottom": 0.4518
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195805.html",
+     "left": 0.0076,
+     "top": 0.4694,
+     "right": 0.1768,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195806.html",
+     "left": 0.2045,
+     "top": 0.4694,
+     "right": 0.75,
+     "bottom": 0.8021
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195807.html",
+     "left": 0.2045,
+     "top": 0.8196,
+     "right": 0.75,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第03版\u000103版：要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195808.html",
+     "left": 0.0076,
+     "top": 0.0525,
+     "right": 0.6591,
+     "bottom": 0.5096
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195809.html",
+     "left": 0.6869,
+     "top": 0.0525,
+     "right": 1.0,
+     "bottom": 0.5096
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195810.html",
+     "left": 0.0076,
+     "top": 0.5271,
+     "right": 0.2399,
+     "bottom": 0.7163
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195811.html",
+     "left": 0.2677,
+     "top": 0.5271,
+     "right": 0.7247,
+     "bottom": 0.7828
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195812.html",
+     "left": 0.75,
+     "top": 0.5271,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195813.html",
+     "left": 0.0076,
+     "top": 0.7268,
+     "right": 0.2399,
+     "bottom": 0.8336
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195814.html",
+     "left": 0.2677,
+     "top": 0.8021,
+     "right": 0.7247,
+     "bottom": 0.9982
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195815.html",
+     "left": 0.0076,
+     "top": 0.8424,
+     "right": 0.2399,
+     "bottom": 0.9002
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195816.html",
+     "left": 0.0076,
+     "top": 0.9054,
+     "right": 0.2399,
+     "bottom": 0.9947
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第04版\u000104版：要闻": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195817.html",
+     "left": 0.0076,
+     "top": 0.0525,
+     "right": 0.7677,
+     "bottom": 0.627
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195819.html",
+     "left": 0.7955,
+     "top": 0.063,
+     "right": 0.9924,
+     "bottom": 0.7005
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195818.html",
+     "left": 0.0076,
+     "top": 0.5604,
+     "right": 0.4899,
+     "bottom": 0.627
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195820.html",
+     "left": 0.0076,
+     "top": 0.6427,
+     "right": 0.7677,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195821.html",
+     "left": 0.7955,
+     "top": 0.7198,
+     "right": 1.0,
+     "bottom": 0.8336
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195822.html",
+     "left": 0.7955,
+     "top": 0.8529,
+     "right": 1.0,
+     "bottom": 0.9422
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195823.html",
+     "left": 0.7955,
+     "top": 0.951,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第05版\u000105版：评论": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195824.html",
+     "left": 0.0076,
+     "top": 0.0525,
+     "right": 0.7045,
+     "bottom": 0.3415
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195825.html",
+     "left": 0.7323,
+     "top": 0.0525,
+     "right": 1.0,
+     "bottom": 0.627
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195826.html",
+     "left": 0.0101,
+     "top": 0.3608,
+     "right": 0.7071,
+     "bottom": 0.5867
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195827.html",
+     "left": 0.0076,
+     "top": 0.6025,
+     "right": 0.7045,
+     "bottom": 0.8021
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195828.html",
+     "left": 0.7323,
+     "top": 0.6427,
+     "right": 1.0,
+     "bottom": 0.9755
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195829.html",
+     "left": 0.0076,
+     "top": 0.8196,
+     "right": 0.7045,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195830.html",
+     "left": 0.7323,
+     "top": 0.986,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第09版\u000109版：理论": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195842.html",
+     "left": 0.0076,
+     "top": 0.0525,
+     "right": 1.0,
+     "bottom": 0.5534
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195843.html",
+     "left": 0.0076,
+     "top": 0.5709,
+     "right": 0.7778,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195844.html",
+     "left": 0.803,
+     "top": 0.5709,
+     "right": 1.0,
+     "bottom": 0.9947
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第14版\u000114版：国际": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195861.html",
+     "left": 0.0076,
+     "top": 0.0438,
+     "right": 0.9949,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195862.html",
+     "left": 0.7677,
+     "top": 0.0788,
+     "right": 1.0,
+     "bottom": 0.6497
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195863.html",
+     "left": 0.0152,
+     "top": 0.669,
+     "right": 0.5631,
+     "bottom": 0.9947
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195864.html",
+     "left": 0.8763,
+     "top": 0.669,
+     "right": 1.0,
+     "bottom": 0.6918
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第16版\u000116版：广告": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195867.html",
+     "left": 0.0076,
+     "top": 0.0368,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第17版\u000117版：健康": {
+   "basis": "area",
+   "aspect_ratio": 0.6947,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195868.html",
+     "left": 0.0076,
+     "top": 0.0544,
+     "right": 1.0,
+     "bottom": 0.2474
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195869.html",
+     "left": 0.0076,
+     "top": 0.2526,
+     "right": 1.0,
+     "bottom": 0.7947
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195871.html",
+     "left": 0.8157,
+     "top": 0.786,
+     "right": 1.0,
+     "bottom": 0.7947
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195870.html",
+     "left": 0.0076,
+     "top": 0.8123,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第18版\u000118版：新农村": {
+   "basis": "area",
+   "aspect_ratio": 0.6935,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195872.html",
+     "left": 0.0076,
+     "top": 0.0455,
+     "right": 1.0,
+     "bottom": 0.2277
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195873.html",
+     "left": 0.0076,
+     "top": 0.2452,
+     "right": 1.0,
+     "bottom": 0.7951
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195874.html",
+     "left": 0.0076,
+     "top": 0.8074,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195875.html",
+     "left": 0.7677,
+     "top": 0.9947,
+     "right": 1.0,
+     "bottom": 1.0
+    }
+   ]
+  },
+  "人民日报\u00012026-12-11\u0001第20版\u000120版：副刊": {
+   "basis": "area",
+   "aspect_ratio": 0.7025,
+   "items": [
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195878.html",
+     "left": 0.0153,
+     "top": 0.0538,
+     "right": 0.6582,
+     "bottom": 0.233
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195879.html",
+     "left": 0.7857,
+     "top": 0.0538,
+     "right": 0.9923,
+     "bottom": 0.5735
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195877.html",
+     "left": 0.3597,
+     "top": 0.1219,
+     "right": 0.7474,
+     "bottom": 0.4462
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195880.html",
+     "left": 0.0153,
+     "top": 0.2509,
+     "right": 0.3316,
+     "bottom": 0.6344
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195884.html",
+     "left": 0.3597,
+     "top": 0.3351,
+     "right": 0.6582,
+     "bottom": 0.5323
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195885.html",
+     "left": 0.3597,
+     "top": 0.5484,
+     "right": 0.9821,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195882.html",
+     "left": 0.3597,
+     "top": 0.5914,
+     "right": 0.5867,
+     "bottom": 0.9982
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195883.html",
+     "left": 0.6122,
+     "top": 0.5914,
+     "right": 1.0,
+     "bottom": 1.0
+    },
+    {
+     "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195881.html",
+     "left": 0.0153,
+     "top": 0.6505,
+     "right": 0.3316,
+     "bottom": 1.0
+    }
+   ]
   }
  },
  "records": [
@@ -190948,6 +192659,2198 @@
    },
    "snippets": [
     "…远景乌兰察布星河基地，白色建筑内，一排排算力服务器整齐排列，室外储能装置鳞次栉比，草原绿电顺着输电线路汇入，源源不断生成词元。 作为全球最大人工智能算力超级单体，建筑面积达12万平方米。“整个远景星河基地四期建成后，可将百万卡算力集中部署在同一建筑内，可缩短芯片间的通信距离并提升集群训练…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第12版：国际新闻",
+   "section_no": "第12版",
+   "title": "“大金砖合作”：在变局中锚定全球治理航向",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32592.html",
+   "text_len": 1992,
+   "geometry": {
+    "x1": 3,
+    "y1": 45,
+    "x2": 272,
+    "y2": 274,
+    "left": 0.0076,
+    "top": 0.0798,
+    "right": 0.6869,
+    "bottom": 0.4858,
+    "index": 2,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…约429亿美元，覆盖交通、清洁能源、供水、住房与数字基础设施等关键领域，且始终坚持不附加任何政治条件的原则，真正以发展需求为导向配置资源。在人工智能等治理新疆域，金砖合作着力打破技术垄断、弥合数字鸿沟。中方推动成立世界人工智能合作组织，面向金砖国家等建设国际人工智能应用合作中心，提出金砖…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第12版：国际新闻",
+   "section_no": "第12版",
+   "title": "中国－印尼人工智能应用合作中心在雅加达启动",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32594.html",
+   "text_len": 142,
+   "geometry": {
+    "x1": 3,
+    "y1": 288,
+    "x2": 272,
+    "y2": 406,
+    "left": 0.0076,
+    "top": 0.5106,
+    "right": 0.6869,
+    "bottom": 0.7199,
+    "index": 3,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "中国－印尼人工智能应用合作中心在雅加达启动 嘉宾出席中国—印尼人工智能应用合作中心启动仪式。新华社发 \"> 观众在中国—印尼人工智能应用合作中心参观。新华社发…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第12版：国际新闻",
+   "section_no": "第12版",
+   "title": "美联储加息之路能走多远",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32595.html",
+   "text_len": 1532,
+   "geometry": {
+    "x1": 3,
+    "y1": 420,
+    "x2": 272,
+    "y2": 564,
+    "left": 0.0076,
+    "top": 0.7447,
+    "right": 0.6869,
+    "bottom": 1.0,
+    "index": 4,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…预测值，这意味着美联储明年可能进一步加息。 鉴于当前通胀、就业和经济增长形势，市场预期美联储明年初将再加息两次。如果能源价格不出现大的反弹，人工智能投资潮持续降温，美联储明年下半年很可能保持观望，随后逐步开启新一轮降息周期。不过，不确定性也让美联储明年的货币政策路径存在较大变数。 美联储…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第10版：综合新闻",
+   "section_no": "第10版",
+   "title": "广东深圳：集群创新推动产业发展",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32607.html",
+   "text_len": 693,
+   "geometry": {
+    "x1": 3,
+    "y1": 36,
+    "x2": 106,
+    "y2": 217,
+    "left": 0.0076,
+    "top": 0.0642,
+    "right": 0.2677,
+    "bottom": 0.3868,
+    "index": 1,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…记者，累计制作超万杯饮品。同款机器人还能在机场整理行李推车，在工业现场完成电路板物料上下料。 支撑机器人快速成长的，是深圳雄厚的产业基础。在人工智能企业扎堆的南山“机器人谷”，200余家产业链企业、十余所高校院所及科研机构汇聚于此，半小时就能配齐一台机器人所需的软硬件。紧密的产业配套和高…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第10版：综合新闻",
+   "section_no": "第10版",
+   "title": "第五届京津冀自贸试验区联席活动举办",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32612.html",
+   "text_len": 543,
+   "geometry": {
+    "x1": 3,
+    "y1": 227,
+    "x2": 223,
+    "y2": 288,
+    "left": 0.0076,
+    "top": 0.4046,
+    "right": 0.5631,
+    "bottom": 0.5134,
+    "index": 6,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…验区曹妃甸片区举办。京津冀三地自贸试验区管理机构负责同志共同签署《京津冀自贸试验区“聚力协同创新 推进自主开放”行动方案》，并围绕绿色低碳、人工智能、维修制造、数字贸易等领域提出一系列探索任务。 活动现场，三地共同发布了18项京津冀自贸试验区协同创新成果，集中展现三地自贸试验区在贸易通关…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第01版：头版",
+   "section_no": "第01版",
+   "title": "中央经济工作会议在北京举行",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32624.html",
+   "text_len": 4245,
+   "geometry": {
+    "x1": 3,
+    "y1": 7,
+    "x2": 396,
+    "y2": 382,
+    "left": 0.0076,
+    "top": 0.0124,
+    "right": 1.0,
+    "bottom": 0.6773,
+    "index": 1,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第01版：头版",
+   "section_no": "第01版",
+   "title": "适应新形势，更好担负职责和使命",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32625.html",
+   "text_len": 1395,
+   "geometry": {
+    "x1": 3,
+    "y1": 392,
+    "x2": 194,
+    "y2": 481,
+    "left": 0.0076,
+    "top": 0.695,
+    "right": 0.4899,
+    "bottom": 0.8528,
+    "index": 2,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…开发周期超过6年，斩获多项国际游戏大奖……这些叫得响、传得开的文化产品，都是远离浮躁、呕心沥血铸就的。 今天，随着时代发展特别是互联网普及、人工智能大量应用，文艺创作主体更加多元、方式更加灵活。参与者越多，手段越先进，越要防止心浮气躁、粗制滥造。 广大文艺工作者静下心、沉住气，从人民火热…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第01版：头版",
+   "section_no": "第01版",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32627.html",
+   "text_len": 1790,
+   "geometry": {
+    "x1": 3,
+    "y1": 490,
+    "x2": 194,
+    "y2": 564,
+    "left": 0.0076,
+    "top": 0.8688,
+    "right": 0.4899,
+    "bottom": 1.0,
+    "index": 4,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6%，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第01版：头版",
+   "section_no": "第01版",
+   "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32628.html",
+   "text_len": 2390,
+   "geometry": {
+    "x1": 204,
+    "y1": 490,
+    "x2": 396,
+    "y2": 564,
+    "left": 0.5152,
+    "top": 0.8688,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 5,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…生产力，加快建设现代化产业体系”作出部署。 科技部部长阴和俊说，这为推动我国科技创新进一步指明了前进方向，提供了战略指引。科技部将牢牢抓住以人工智能为代表的新一轮科技革命和产业变革历史机遇，部署实施新一批国家科技重大专项和重点专项，努力抢占科技和产业发展制高点。强化科技创新的支撑引领作用…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第08版：教科新闻",
+   "section_no": "第08版",
+   "title": "光通信有了通用底座",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32631.html",
+   "text_len": 901,
+   "geometry": {
+    "x1": 6,
+    "y1": 40,
+    "x2": 134,
+    "y2": 222,
+    "left": 0.0152,
+    "top": 0.0714,
+    "right": 0.3384,
+    "bottom": 0.3964,
+    "index": 2,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "光通信有了通用底座 【瞧！我们的前沿科技】 本报北京12月10日电（记者晋浩天） 用人工智能生成一段视频，背后可能是成千上万颗计算芯片在同时工作，海量数据要在它们之间流动，甚至还要跨城。北京大学电子学院研究员常林团队与合作者提出一套…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第08版：教科新闻",
+   "section_no": "第08版",
+   "title": "在实践中培育创新能力",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32634.html",
+   "text_len": 914,
+   "geometry": {
+    "x1": 148,
+    "y1": 144,
+    "x2": 290,
+    "y2": 289,
+    "left": 0.3737,
+    "top": 0.2571,
+    "right": 0.7323,
+    "bottom": 0.5161,
+    "index": 3,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "…发可用的数智产品，在实践中培育创新能力。 过去，创新创业基础课以概念讲授开场、以小组商业计划书收尾，学生“知道”创业，却从没“做过”。生成式人工智能普及后，问题更突出。“AI一分钟就能生成一份计划书。如果课堂只是‘加AI’，学生的判断和责任反而被替代了。”李钒说。 这样的痛点，不仅存在于…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第08版：教科新闻",
+   "section_no": "第08版",
+   "title": "把专业群建在产业链上 服务产业升级",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32636.html",
+   "text_len": 1608,
+   "geometry": {
+    "x1": 10,
+    "y1": 301,
+    "x2": 197,
+    "y2": 557,
+    "left": 0.0253,
+    "top": 0.5375,
+    "right": 0.4975,
+    "bottom": 0.9946,
+    "index": 7,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "…”；在校外，“双高协同”：高新区的“产业手”握住高校的“智慧脑”，企业提出的是一个综合难题，学校给出的是一站式方案——机械加电气，再加软件和人工智能。 拆解岗位 课程追着技术跑 专业群选派骨干教师到北京精雕、埃斯顿等链主企业“浸入式跟岗”——站到岗位上看，跟着师傅干，把岗位究竟需要什么，…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第02版：要闻",
+   "section_no": "第02版",
+   "title": "科技创新为发展蓄势赋能",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32638.html",
+   "text_len": 1634,
+   "geometry": {
+    "x1": 3,
+    "y1": 35,
+    "x2": 194,
+    "y2": 232,
+    "left": 0.0076,
+    "top": 0.0621,
+    "right": 0.4899,
+    "bottom": 0.4113,
+    "index": 1,
+    "total": 2,
+    "basis": "area"
+   },
+   "snippets": [
+    "…括120余位院士、98位国内外大学校长在内的千余位专家学者和企业家等代表齐聚一堂，聚焦前沿热点，碰撞思想火花，论科技赋能，话合作发展。 纵论人工智能赋能 当前，数字技术尤其是人工智能快速演进，进一步重塑全球发展格局。无论是研讨人工智能前沿技术的人工智能论坛，还是促进科技、金融与产业深度融…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第03版：评论",
+   "section_no": "第03版",
+   "title": "【光明论坛】数字为桥，黄河文化走向世界",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32655.html",
+   "text_len": 1785,
+   "geometry": {
+    "x1": 3,
+    "y1": 35,
+    "x2": 248,
+    "y2": 232,
+    "left": 0.0076,
+    "top": 0.0627,
+    "right": 0.6263,
+    "bottom": 0.4158,
+    "index": 1,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…品格。近日，习近平总书记对进一步做好黄河保护治理工作作出重要指示，强调“传承弘扬黄河文化，努力让这条母亲河越来越美”。今天，大数据、云计算、人工智能、虚拟现实等新一代信息技术快速迭代，数字人文兴起，文化传播的路径、形式、载体正在发生前所未有的深刻变革。如何借助数字人文技术的力量，让这条奔…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "光明日报",
+   "date": "2026-12-11",
+   "section": "第03版：评论",
+   "section_no": "第03版",
+   "title": "【文化评析】从“同心合锦”围巾看非遗发展新方向",
+   "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32657.html",
+   "text_len": 1698,
+   "geometry": {
+    "x1": 3,
+    "y1": 247,
+    "x2": 248,
+    "y2": 420,
+    "left": 0.0076,
+    "top": 0.4427,
+    "right": 0.6263,
+    "bottom": 0.7527,
+    "index": 3,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…数据库等技术手段，既记录代表作品与技艺流程，也留存有关传承人群、文化空间及相关生活实践的资料，为非遗的系统性保护和创新积累可持续利用的资源。人工智能既可辅助资料整理与知识挖掘，也可依托数据与算力，生成多种设计方案，为创作者提供参考；虚拟现实等技术则能将技艺流程与文化空间转化为可进入、可交…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "SC01版：深圳观察",
+   "section_no": "SC01",
+   "title": "持续拓展亚太产业协作“朋友圈”-深圳观察-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188601.html",
+   "text_len": 1993,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.4503,
+    "right": 0.5892,
+    "bottom": 0.97,
+    "index": 2,
+    "total": 3,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…地青年企业拓展国际市场提供全方位服务支持。 此外，中国电子信息行业联合会副会长兼执行秘书长王建伟、联合国全球契约组织驻华代表特使吴婷分别围绕人工智能赋能新型工业化、可持续产业生态构建等议题作主旨分享。 深圳路径是鲜活的发展样本 活动同步设置圆桌对话与两场专题分论坛，来自不同经济体的嘉宾围…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "SC02版：深圳观察·专题",
+   "section_no": "SC02",
+   "title": "光明区长圳学校 推动科技教育从“看实验”走向“真探究”-深圳观察·专题-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188604.html",
+   "text_len": 2804,
+   "geometry": {
+    "left": 0.0216,
+    "top": 0.5358,
+    "right": 0.9908,
+    "bottom": 0.9942,
+    "index": 2,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…入手，把科技教育铺到全体学生面前，并按照学段特点搭建阶梯。 低年级侧重自然观察和趣味体验；中年级进入动手实验和编程启蒙；高年级和初中部则走向人工智能、工程发明、传媒科创和小课题研究，基础不同的孩子，都能找到自己可以上手的环节。 日常课堂则嵌入“科普小课堂”，探究环节纳入常规课时；科创社团…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "HC02版：惠州观察·关注",
+   "section_no": "HC02",
+   "title": "让知识可感 让教学有“数”-惠州观察·关注-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188608.html",
+   "text_len": 4127,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.0439,
+    "right": 0.9908,
+    "bottom": 0.9942,
+    "index": 1,
+    "total": 1,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…识可感 让教学有“数”-惠州观察·关注-2026年12月11日 日前，中办、国办印发的《关于深入推进基础教育高质量发展的意见》提出“稳妥推进人工智能融入教育教学和学校治理，赋能教、学、管、评、研等应用场景”。今年继《“人工智能+教育”行动计划》《教育发展“十五五”规划》相继出台之后，这份…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "HC04版：惠州观察·专题",
+   "section_no": "HC04",
+   "title": "民生水库装上“智慧大脑”-惠州观察·专题-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188612.html",
+   "text_len": 1512,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.403,
+    "right": 0.9908,
+    "bottom": 0.6697,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…应急预案、移动应用、智能巡检、平台安全运维等智慧核心模块，统筹推进数据治理与整体系统集成工作，推动水库管理迈入数字化新阶段。 这个以大数据、人工智能、数字孪生为底座的现代化管理平台，让水库运行管理从“靠经验”转向“靠数据”，从“人工巡查”迈向“天、空、地、水、工”一体化感知。 撰文：马发…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "HC01版：惠州观察",
+   "section_no": "HC01",
+   "title": "锚定万亿之城 落子五年之局-惠州观察-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188614.html",
+   "text_len": 2546,
+   "geometry": {
+    "left": 0.0315,
+    "top": 0.1005,
+    "right": 0.9759,
+    "bottom": 0.9861,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…产城并举、城乡并重、陆海并进，推动经济实现质的有效提升和量的合理增长，奋力打造万亿GDP、千万级人口城市。 发布会聚焦制造业升级、湾区协同、人工智能和机器人产业发展、教育提质，介绍了惠州增强发展动能、提升城市承载力的思路与举措。 ●采写：南方日报记者 徐安童 摄影：南方日报记者 王昌辉 …"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "FC01版：佛山观察",
+   "section_no": "FC01",
+   "title": "让才华落地 让青春安居-佛山观察-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188616.html",
+   "text_len": 2535,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.0855,
+    "right": 0.9908,
+    "bottom": 0.5185,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…场活力充沛。更不用说，还有各大实验室、研究机构、博士后工作站“任君挑选”。 产业向新，缺的从来都不是机会，而是人才。随着新型储能、智能家电、人工智能等新赛道不断拓宽，佛山面向全球的市场也进一步扩大，不同专业背景的人才都能找到一展所长的舞台。 佛山人汪自禹从中国人民大学毕业后返回了家乡，入…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "FC03版：佛山观察·城事",
+   "section_no": "FC03",
+   "title": "佛山制造 “博”采智慧-佛山观察·城事-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188620.html",
+   "text_len": 1848,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.0416,
+    "right": 0.9908,
+    "bottom": 0.4896,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…产业体系和丰富的应用场景。今年以来，佛山着力构建“1+7+3+3+N”的现代化产业体系，推动产业链、人才链、金融链与创新链深度融合，并实施“人工智能+制造业”融合发展六大行动，面向人才持续开放落地应用接口，为具备产业化潜力的技术提供广阔转化机遇。 开营仪式上，佛山大学与动析智能科技（佛山…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "FC03版：佛山观察·城事",
+   "section_no": "FC03",
+   "title": "十届赛事拉动千亿效益-佛山观察·城事-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188621.html",
+   "text_len": 2326,
+   "geometry": {
+    "left": 0.0,
+    "top": 0.5289,
+    "right": 0.9908,
+    "bottom": 0.9954,
+    "index": 2,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…钟，快速且安全。 这台X7s-AI智能带电接火机器人，来自广东冠能电力科技发展有限公司（下称“冠能科技”），是今年佛山“市长杯”工业设计大赛人工智能组别作品。12月9日，它在第十届佛山“市长杯”工业设计大赛活动优秀作品展上亮相。 自2012年启动办赛，今年佛山“市长杯”已办至第十届，累计…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "FC04版：佛山观察·专题",
+   "section_no": "FC04",
+   "title": "科技金融精准破局 托举佛山实体经济-佛山观察·专题-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188623.html",
+   "text_len": 1986,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.5404,
+    "right": 0.9908,
+    "bottom": 0.9942,
+    "index": 2,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…业搭建银企对接平台。活动现场落地多项合作，签约区域战略合作协议、发布“中试保融通”银保方案、揭牌科技金融外部专家智库，同步推出《佛山市南海区人工智能全产业链“千亿万企”金融服务方案》，依托产学研协同平台，持续提升AI产业链金融服务专业度。 与此同时，该行精准布局数字经济新赛道，落地分行首…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "GC02版：广州观察·关注",
+   "section_no": "GC02",
+   "title": "万岗聚才 广货传情-广州观察·关注-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188637.html",
+   "text_len": 2319,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.037,
+    "right": 0.9908,
+    "bottom": 0.5196,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…位供给不靠数量堆叠，而是把广州最需要的产业赛道摆到了台前。 第二个关键词是“对得上”。本次招聘会紧扣“立产业潮头、聚天下英才”主线，现场设置人工智能软硬件生态、新一代电子信息及集成电路、新能源及汽车制造、生物医药及大健康、金融服务和商贸业、其他现代服务业、智能制造及新材料产业、APEC双…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "GC02版：广州观察·关注",
+   "section_no": "GC02",
+   "title": "广州构建校园垃圾分类教育长效机制-广州观察·关注-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188638.html",
+   "text_len": 1927,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.545,
+    "right": 0.9908,
+    "bottom": 0.9942,
+    "index": 2,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…同学段设计教学内容。 教学形式也在不断创新。2025年秋季开学季，广州市生活垃圾分类市级示范公开课走进黄埔区东荟花园小学，该校校长李晓宇结合人工智能技术与环保科普，探索更具吸引力的垃圾分类教学方式。2026年秋季开学季，荔湾区将垃圾分类课堂搬进游园会，分类足球、分类高尔夫、西关摇铃回收等…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "GC04版：广州观察·区势",
+   "section_no": "GC04",
+   "title": "南沙科创合作迈向城市共建-广州观察·区势-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188641.html",
+   "text_len": 2436,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.0462,
+    "right": 0.9925,
+    "bottom": 0.5277,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…经双轮遴选和投资机构多轮筛选，梳理出73项高成长潜力成果重点推介，知识产权链条清晰可溯，杜绝“二手包装”“概念拼盘”，覆盖生命健康、新材料、人工智能、新能源等赛道。 “我们帮硬科技项目在最初一公里找到对的资金与对的市场，形成成熟一批、成长一批、储备一批的项目蓄水池。”全重大湾区中心主任卢…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "DC02版：东莞观察·关注",
+   "section_no": "DC02",
+   "title": "莞港印刷业携手向价值链高端迈进-东莞观察·关注-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188643.html",
+   "text_len": 3231,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.0439,
+    "right": 0.9908,
+    "bottom": 0.56,
+    "index": 1,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…外市场，加强产业链上下游供需协同。 将于2027年4月在东莞举行的第六届中国（广东）国际印刷技术展览会，也将为行业展示数字印刷、数字自动化、人工智能等领域的新技术、新成果提供平台。 东莞将以此次交流会为新起点，不断探索两地产业合作的最大公约数，推动莞港印刷业在合作交融中突破困局、开拓新局…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "DC02版：东莞观察·关注",
+   "section_no": "DC02",
+   "title": "微钻铸器 匠心育才-东莞观察·关注-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188644.html",
+   "text_len": 2338,
+   "geometry": {
+    "left": 0.0,
+    "top": 0.5797,
+    "right": 0.9908,
+    "bottom": 0.9919,
+    "index": 2,
+    "total": 2,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…空间，也是李政持续思考的问题。 2023年，李政当选第十四届全国人大代表。他将产业一线的观察和思考带上全国两会，连续多年围绕高技能人才培养、人工智能与制造业融合、产教融合等议题建言献策。 立足自身实践，他提出构建“头部企业+院校+行业组织”协同育人模式，完善相关激励政策，调动企业参与技能…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A07版：要闻",
+   "section_no": "A07",
+   "title": "“不断增强我国发展的确定性和可持续性”-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188659.html",
+   "text_len": 6145,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.4353,
+    "right": 0.9908,
+    "bottom": 0.918,
+    "index": 2,
+    "total": 3,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…9月，全国先进制造业大会召开，总书记提出明确要求，“坚持智能化、绿色化、融合化方向，持续做大做强先进制造业”。 推进传统产业焕新行动、实施“人工智能+制造”专项行动……促转型、促融合、育新机，先进制造业向新向优发展。 先进制造业与现代服务业深度融合，现代化产业体系焕发蓬勃生机： 长征十号…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A07版：要闻",
+   "section_no": "A07",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188660.html",
+   "text_len": 1798,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.94,
+    "right": 0.9908,
+    "bottom": 0.9942,
+    "index": 3,
+    "total": 3,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6％，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A09版：广东",
+   "section_no": "A09",
+   "title": "2026年全球市长论坛在穗开幕-广东-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188662.html",
+   "text_len": 1105,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.2448,
+    "right": 0.7916,
+    "bottom": 0.4065,
+    "index": 4,
+    "total": 10,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…首都拉巴特市市长法蒂哈·埃尔·穆德尼认为，本届论坛的主题恰逢其时，意义重大。“我们正在见证城市发展被深刻地重新定义，其驱动力量包括技术加速、人工智能、数字转型以及我们各个经济体和社会日益增强的相互依存。这些发展正在根本性地改变城市的治理方式、公共服务的提供方式以及各地如何预判并回应民众的…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A09版：广东",
+   "section_no": "A09",
+   "title": "持续打造“粤法护企”品牌-广东-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188668.html",
+   "text_len": 462,
+   "geometry": {
+    "left": 0.8232,
+    "top": 0.2333,
+    "right": 0.9908,
+    "bottom": 0.4677,
+    "index": 3,
+    "total": 10,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…三年来，全省法院共完成各类课题研究969项、重大课题137项，发改案件“预瑕疵”评定处理机制等48项改革经验获最高人民法院、省委深改委推广，人工智能、数据权益等调研成果率先转化成为司法保护规则。在今年公布的首届全国法院调研成果评选中，广东法院入围总数名列第一。"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A01版：要闻",
+   "section_no": "A01",
+   "title": "中央经济工作会议在北京举行-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188681.html",
+   "text_len": 4175,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.0196,
+    "right": 0.9908,
+    "bottom": 0.6259,
+    "index": 1,
+    "total": 5,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A01版：要闻",
+   "section_no": "A01",
+   "title": "“不断增强我国发展的确定性和可持续性”-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188682.html",
+   "text_len": 6145,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.6513,
+    "right": 0.4813,
+    "bottom": 0.8568,
+    "index": 2,
+    "total": 5,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…9月，全国先进制造业大会召开，总书记提出明确要求，“坚持智能化、绿色化、融合化方向，持续做大做强先进制造业”。 推进传统产业焕新行动、实施“人工智能+制造”专项行动……促转型、促融合、育新机，先进制造业向新向优发展。 先进制造业与现代服务业深度融合，现代化产业体系焕发蓬勃生机： 长征十号…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A01版：要闻",
+   "section_no": "A01",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188683.html",
+   "text_len": 1798,
+   "geometry": {
+    "left": 0.5178,
+    "top": 0.6513,
+    "right": 0.9908,
+    "bottom": 0.8568,
+    "index": 3,
+    "total": 5,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6％，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A11版：广东·时事",
+   "section_no": "A11",
+   "title": "重视产业园培育 加强经营主体扶持-广东·时事-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188699.html",
+   "text_len": 895,
+   "geometry": {
+    "left": 0.1892,
+    "top": 0.8002,
+    "right": 0.634,
+    "bottom": 0.9942,
+    "index": 10,
+    "total": 10,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…区集聚，符合条件的存量厂房、专业批发市场改造项目可按规定获得支持。 在加强经营主体扶持方面，《条例》鼓励平台企业、独立站和自主品牌发展，推动人工智能客服、翻译、选品、直播等新技术应用。在要素保障方面，《条例》明确仓储用地纳入国土空间规划，设立信贷风险补偿机制和提供融资信贷服务，将跨境电商…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A02版：要闻",
+   "section_no": "A02",
+   "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188709.html",
+   "text_len": 2376,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.052,
+    "right": 0.9908,
+    "bottom": 0.3118,
+    "index": 1,
+    "total": 3,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…生产力，加快建设现代化产业体系”作出部署。 科技部部长阴和俊说，这为推动我国科技创新进一步指明了前进方向，提供了战略指引。科技部将牢牢抓住以人工智能为代表的新一轮科技革命和产业变革历史机遇，部署实施新一批国家科技重大专项和重点专项，努力抢占科技和产业发展制高点。强化科技创新的支撑引领作用…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A02版：要闻",
+   "section_no": "A02",
+   "title": "勠力同心、奋发进取 牢牢把握发展主动权-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188710.html",
+   "text_len": 7468,
+   "geometry": {
+    "left": 0.0083,
+    "top": 0.3383,
+    "right": 0.6572,
+    "bottom": 0.9688,
+    "index": 2,
+    "total": 3,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…署“做好灵活就业人员和新就业群体权益保障”“深化欠薪治理”“加强外包领域治理”，有利于推动劳动关系更和谐、就业环境更公平。 会议提出“加强对人工智能就业影响的监测评估和有效应对”“坚持技术惠民、科技向善”。“这释放了推动技术进步与扩大就业良性互动的鲜明信号。”莫荣说，落实落细相关部署，要…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A03版：要闻",
+   "section_no": "A03",
+   "title": "广东省人工智能专家委员会第一次会议在深圳举行-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188715.html",
+   "text_len": 580,
+   "geometry": {
+    "left": 0.7004,
+    "top": 0.06,
+    "right": 0.9908,
+    "bottom": 0.2517,
+    "index": 2,
+    "total": 5,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "广东省人工智能专家委员会第一次会议在深圳举行-要闻-2026年12月11日 南方日报讯 （记者/陈嵘伟 骆骁骅）12月10日下午，智庐会议——2026AI…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "南方日报",
+   "date": "2026-12-11",
+   "section": "A03版：要闻",
+   "section_no": "A03",
+   "title": "勠力同心、奋发进取 牢牢把握发展主动权-要闻-2026年12月11日",
+   "url": "https://epaper.nfnews.com/nfdaily/html/202612/11/content_10188716.html",
+   "text_len": 7468,
+   "geometry": {
+    "left": 0.7004,
+    "top": 0.2644,
+    "right": 0.9908,
+    "bottom": 0.9919,
+    "index": 3,
+    "total": 5,
+    "basis": "mapping"
+   },
+   "snippets": [
+    "…署“做好灵活就业人员和新就业群体权益保障”“深化欠薪治理”“加强外包领域治理”，有利于推动劳动关系更和谐、就业环境更公平。 会议提出“加强对人工智能就业影响的监测评估和有效应对”“坚持技术惠民、科技向善”。“这释放了推动技术进步与扩大就业良性互动的鲜明信号。”莫荣说，落实落细相关部署，要…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A01 要闻)",
+   "section_no": "A01",
+   "title": "中央经济工作会议在北京举行",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2974_775199.htm",
+   "text_len": 3898,
+   "geometry": {
+    "x1": 16,
+    "y1": 203,
+    "x2": 711,
+    "y2": 545,
+    "left": 0.0225,
+    "top": 0.2026,
+    "right": 1.0,
+    "bottom": 0.5439,
+    "index": 2,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A02) 要闻",
+   "section_no": "A02",
+   "title": "“不断增强我国发展的确定性和可持续性”",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2975_775208.htm",
+   "text_len": 6131,
+   "geometry": {
+    "x1": 16,
+    "y1": 71,
+    "x2": 710,
+    "y2": 746,
+    "left": 0.0225,
+    "top": 0.0709,
+    "right": 1.0,
+    "bottom": 0.7445,
+    "index": 2,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…9月，全国先进制造业大会召开，总书记提出明确要求，“坚持智能化、绿色化、融合化方向，持续做大做强先进制造业”。 推进传统产业焕新行动、实施“人工智能+制造”专项行动……促转型、促融合、育新机，先进制造业向新向优发展。 先进制造业与现代服务业深度融合，现代化产业体系焕发蓬勃生机： 长征十号…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A02) 要闻",
+   "section_no": "A02",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2975_775209.htm",
+   "text_len": 1792,
+   "geometry": {
+    "x1": 16,
+    "y1": 776,
+    "x2": 710,
+    "y2": 1002,
+    "left": 0.0225,
+    "top": 0.7745,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 3,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6％，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A03) 要闻",
+   "section_no": "A03",
+   "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2976_775211.htm",
+   "text_len": 2368,
+   "geometry": {
+    "x1": 16,
+    "y1": 71,
+    "x2": 710,
+    "y2": 348,
+    "left": 0.0225,
+    "top": 0.0987,
+    "right": 1.0,
+    "bottom": 0.484,
+    "index": 2,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…生产力，加快建设现代化产业体系”作出部署。 科技部部长阴和俊说，这为推动我国科技创新进一步指明了前进方向，提供了战略指引。科技部将牢牢抓住以人工智能为代表的新一轮科技革命和产业变革历史机遇，部署实施新一批国家科技重大专项和重点专项，努力抢占科技和产业发展制高点。强化科技创新的支撑引领作用…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A03) 要闻",
+   "section_no": "A03",
+   "title": "广东省人工智能专家委员会第一次会议在深圳举行",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2976_775213.htm",
+   "text_len": 576,
+   "geometry": {
+    "x1": 16,
+    "y1": 612,
+    "x2": 463,
+    "y2": 719,
+    "left": 0.0225,
+    "top": 0.8512,
+    "right": 0.6521,
+    "bottom": 1.0,
+    "index": 4,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "广东省人工智能专家委员会第一次会议在深圳举行 羊城晚报讯 记者扶贝贝报道：12月10日下午，智庐会议——2026AIR30人座谈会暨广东省人工智能专家委员…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A04) 2026中国数字文娱大会特别报道",
+   "section_no": "A04",
+   "title": "从广州天河出发，照见中国数字文娱产业未来",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2977_775197.htm",
+   "text_len": 4605,
+   "geometry": {
+    "x1": 16,
+    "y1": 55,
+    "x2": 711,
+    "y2": 1002,
+    "left": 0.0225,
+    "top": 0.0549,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 2,
+    "total": 2,
+    "basis": "area"
+   },
+   "snippets": [
+    "…3.8%；规上文化企业1174家，营收2523.87亿元，同比增长9.7%，占全市37.8%。 产业高地已筑起，生长逻辑正开题。当下，生成式人工智能把内容生产的成本压到前所未有的低点，产业真正稀缺的东西反而清晰起来：不只是产能，更是让创意持续发生的能力。今年大会的主题词之一是“场景重构”…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "羊城晚报",
+   "date": "2026-12-11",
+   "section": "(A07) 专题;广告",
+   "section_no": "A07",
+   "title": "三条主线撑起万亿蓝图",
+   "url": "http://ep.ycwb.com/epaper/ycwb/html/2026-12/11/content_2980_775118.htm",
+   "text_len": 2936,
+   "geometry": {
+    "x1": 16,
+    "y1": 71,
+    "x2": 711,
+    "y2": 520,
+    "left": 0.0225,
+    "top": 0.0712,
+    "right": 1.0,
+    "bottom": 0.5216,
+    "index": 2,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…建成，加速器驱动嬗变研究装置（CiADS）建设及东江实验室成果转化取得突破性进展。 更值得关注的是未来产业布局。在惠州“十五五”产业棋局中，人工智能被摆在突出位置。在规划纲要中明确提出“全力发展未来产业，打造珠江东岸人工智能和机器人产业带”，并部署“厚植人工智能制造优势”“强化人工智能技…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第01版 : 要闻",
+   "section_no": "第01版",
+   "title": "中央经济工作会议在北京举行",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144740_20093161.htm",
+   "text_len": 4645,
+   "geometry": {
+    "x1": 10,
+    "y1": 150,
+    "x2": 700,
+    "y2": 674,
+    "left": 0.0141,
+    "top": 0.1499,
+    "right": 0.9845,
+    "bottom": 0.6733,
+    "index": 1,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第02版 : 评论·观察",
+   "section_no": "第02版",
+   "title": "青睐“双休”与崇尚奋斗并不矛盾",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093166.htm",
+   "text_len": 2615,
+   "geometry": {
+    "x1": 10,
+    "y1": 65,
+    "x2": 515,
+    "y2": 415,
+    "left": 0.0144,
+    "top": 0.0642,
+    "right": 0.741,
+    "bottom": 0.4097,
+    "index": 2,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…高校新风 第09版：体育美育 第10版：教育展台 第11版：高校新风 第12版：一线风采 第13版：广告 青睐“双休”与崇尚奋斗并不矛盾 让人工智能素养“拾级而上” 小心“低门槛兼职”陷阱 学校尽职免责制度须细化操作标准 捕捉年度学科热词背后的教育契机"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第02版 : 评论·观察",
+   "section_no": "第02版",
+   "title": "让人工智能素养“拾级而上”",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093167.htm",
+   "text_len": 2186,
+   "geometry": {
+    "x1": 536,
+    "y1": 54,
+    "x2": 695,
+    "y2": 741,
+    "left": 0.7712,
+    "top": 0.0533,
+    "right": 1.0,
+    "bottom": 0.7315,
+    "index": 1,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "让人工智能素养“拾级而上” 第02版： 评论·观察 上一版 下一版 第01版 : 要闻 第02版 : 评论·观察 第03版 : 新闻·要闻 第04版 …"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第02版 : 评论·观察",
+   "section_no": "第02版",
+   "title": "小心“低门槛兼职”陷阱",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093168.htm",
+   "text_len": 987,
+   "geometry": {
+    "x1": 159,
+    "y1": 445,
+    "x2": 515,
+    "y2": 743,
+    "left": 0.2288,
+    "top": 0.4393,
+    "right": 0.741,
+    "bottom": 0.7335,
+    "index": 3,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…高校新风 第09版：体育美育 第10版：教育展台 第11版：高校新风 第12版：一线风采 第13版：广告 青睐“双休”与崇尚奋斗并不矛盾 让人工智能素养“拾级而上” 小心“低门槛兼职”陷阱 学校尽职免责制度须细化操作标准 捕捉年度学科热词背后的教育契机"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第02版 : 评论·观察",
+   "section_no": "第02版",
+   "title": "学校尽职免责制度须细化操作标准",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093169.htm",
+   "text_len": 1698,
+   "geometry": {
+    "x1": 10,
+    "y1": 456,
+    "x2": 138,
+    "y2": 1013,
+    "left": 0.0144,
+    "top": 0.4501,
+    "right": 0.1986,
+    "bottom": 1.0,
+    "index": 4,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…高校新风 第09版：体育美育 第10版：教育展台 第11版：高校新风 第12版：一线风采 第13版：广告 青睐“双休”与崇尚奋斗并不矛盾 让人工智能素养“拾级而上” 小心“低门槛兼职”陷阱 学校尽职免责制度须细化操作标准 捕捉年度学科热词背后的教育契机"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第02版 : 评论·观察",
+   "section_no": "第02版",
+   "title": "捕捉年度学科热词背后的教育契机",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144741_20093170.htm",
+   "text_len": 2215,
+   "geometry": {
+    "x1": 159,
+    "y1": 764,
+    "x2": 695,
+    "y2": 1010,
+    "left": 0.2288,
+    "top": 0.7542,
+    "right": 1.0,
+    "bottom": 0.997,
+    "index": 5,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…文化脉动，及时回应社会需求。 随着经济社会发展，单一静态的学科设置越来越难以解决多元动态的现实问题。“出版智能体”“具身导航”等新名词，正是人工智能技术向纵深发展，并赋能千行百业的跨界融合表达。因此，教育改革也应打破传统学科“单兵作战”局面。一方面，要优化基础教育阶段课程体系，加强融人文…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第03版 : 新闻·要闻",
+   "section_no": "第03版",
+   "title": "未来教师公益计划工作推进会召开",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144742_20093172.htm",
+   "text_len": 1258,
+   "geometry": {
+    "x1": 479,
+    "y1": 65,
+    "x2": 695,
+    "y2": 257,
+    "left": 0.6892,
+    "top": 0.0642,
+    "right": 1.0,
+    "bottom": 0.2537,
+    "index": 2,
+    "total": 8,
+    "basis": "area"
+   },
+   "snippets": [
+    "…师公益计划工作推进会在京召开。教育部党组成员、副部长杜江峰出席并讲话。 会议指出，教师是立教之本、兴教之源，是建设教育强国的关键力量。当前，人工智能正深刻重塑教育形态，改变知识获取的方式、教学组织的方式和师生互动的方式，充分发挥教师的育人主导作用、提升教师人工智能素养尤为重要。会议强调，…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "中国教育报",
+   "date": "2026-12-11",
+   "section": "第04版 : 文化周末",
+   "section_no": "第04版",
+   "title": "纸上有人",
+   "url": "https://paper.jyb.cn/zgjyb/html/2026-12/11/content_144743_20093276.htm",
+   "text_len": 2900,
+   "geometry": {
+    "x1": 10,
+    "y1": 610,
+    "x2": 446,
+    "y2": 1005,
+    "left": 0.0143,
+    "top": 0.607,
+    "right": 0.639,
+    "bottom": 1.0,
+    "index": 4,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…活中的苦恼去读的。学生永远18岁，而我则从而立之年教到了不惑之年，“05后”的他们有哪些精神苦恼和文化需求？同行们对此积累了哪些经验和智慧？人工智能和交叉学科兴起的时代热潮下，校园正发生着哪些鲜活的文化现象？老师们又作出了哪些新思考？这些都是我希望从这张报纸上看到的。 呈现鲜活的校园文化…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "湛江日报",
+   "date": "2026-12-11",
+   "section": "第2版：新闻+ 要闻",
+   "section_no": "第02版",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
+   "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098828.htm",
+   "text_len": 1790,
+   "geometry": {
+    "x1": 2,
+    "y1": 35,
+    "x2": 262,
+    "y2": 204,
+    "left": 0.006,
+    "top": 0.0648,
+    "right": 0.7798,
+    "bottom": 0.3778,
+    "index": 1,
+    "total": 6,
+    "basis": "area"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6%，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "湛江日报",
+   "date": "2026-12-11",
+   "section": "第2版：新闻+ 要闻",
+   "section_no": "第02版",
+   "title": "适应新形势，更好担负职责和使命",
+   "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098831.htm",
+   "text_len": 1412,
+   "geometry": {
+    "x1": 3,
+    "y1": 213,
+    "x2": 261,
+    "y2": 361,
+    "left": 0.0089,
+    "top": 0.3944,
+    "right": 0.7768,
+    "bottom": 0.6685,
+    "index": 4,
+    "total": 6,
+    "basis": "area"
+   },
+   "snippets": [
+    "…开发周期超过6年，斩获多项国际游戏大奖……这些叫得响、传得开的文化产品，都是远离浮躁、呕心沥血铸就的。 今天，随着时代发展特别是互联网普及、人工智能大量应用，文艺创作主体更加多元、方式更加灵活。参与者越多，手段越先进，越要防止心浮气躁、粗制滥造。 广大文艺工作者静下心、沉住气，从人民火热…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "湛江日报",
+   "date": "2026-12-11",
+   "section": "第2版：新闻+ 要闻",
+   "section_no": "第02版",
+   "title": "中央经济工作会议在北京举行",
+   "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_146378_4098832.htm",
+   "text_len": 3906,
+   "geometry": {
+    "x1": 274,
+    "y1": 263,
+    "x2": 336,
+    "y2": 540,
+    "left": 0.8155,
+    "top": 0.487,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 5,
+    "total": 6,
+    "basis": "area"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "湛江日报",
+   "date": "2026-12-11",
+   "section": "第A01版：要闻",
+   "section_no": "A01",
+   "title": "中央经济工作会议在北京举行",
+   "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098838.htm",
+   "text_len": 3906,
+   "geometry": {
+    "x1": 3,
+    "y1": 63,
+    "x2": 335,
+    "y2": 352,
+    "left": 0.0089,
+    "top": 0.1148,
+    "right": 0.997,
+    "bottom": 0.6412,
+    "index": 2,
+    "total": 6,
+    "basis": "area"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "湛江日报",
+   "date": "2026-12-11",
+   "section": "第A01版：要闻",
+   "section_no": "A01",
+   "title": "2026年湛江市“人工智能发展与法治保障”主题征文研讨会暨颁奖仪式举行",
+   "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61643_4098840.htm",
+   "text_len": 500,
+   "geometry": {
+    "x1": 2,
+    "y1": 458,
+    "x2": 126,
+    "y2": 549,
+    "left": 0.006,
+    "top": 0.8342,
+    "right": 0.375,
+    "bottom": 1.0,
+    "index": 4,
+    "total": 6,
+    "basis": "area"
+   },
+   "snippets": [
+    "2026年湛江市“人工智能发展与法治保障”主题征文研讨会暨颁奖仪式举行 本报讯 （记者卓朝兴 通讯员郑超）12月10日，2026年湛江市“人工智能发展与法治保障”主题…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "湛江日报",
+   "date": "2026-12-11",
+   "section": "第A03版：新闻+ 本地",
+   "section_no": "A03",
+   "title": "激活中小微动能 厚植产业根基",
+   "url": "http://paper.gdzjdaily.com.cn/html/2026-12/11/content_61645_4098858.htm",
+   "text_len": 2678,
+   "geometry": {
+    "x1": 73,
+    "y1": 35,
+    "x2": 336,
+    "y2": 333,
+    "left": 0.2173,
+    "top": 0.0639,
+    "right": 1.0,
+    "bottom": 0.6077,
+    "index": 2,
+    "total": 6,
+    "basis": "area"
+   },
+   "snippets": [
+    "…人”，由大水漫灌转向精准滴灌。与此同时，企业家们也期盼政策保持连续性，进一步精简申报流程，让更多体量偏小的小微企业能够顺畅享受扶持。 湛江市人工智能与机器人协会副秘书长文柏燊表示，参加本次活动，更深切地感受到AI数字化浪潮带来的新机遇，接下来协会将在工信部门指导下抓实“三个一”：搭好一个…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "01版：要闻",
+   "section_no": "第01版",
+   "title": "中央经济工作会议在北京举行",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195800.html",
+   "text_len": 4175,
+   "geometry": {
+    "x1": 3,
+    "y1": 8,
+    "x2": 396,
+    "y2": 379,
+    "left": 0.0076,
+    "top": 0.014,
+    "right": 1.0,
+    "bottom": 0.6649,
+    "index": 1,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…民营和中小微企业、服务消费等领域的支持力度。保持人民币汇率在合理均衡水平上基本稳定。 要强化就业优先政策。扩大就业容量，优化就业结构。加强对人工智能就业影响的监测评估和有效应对。搞活各类经营主体，支持创业带动就业，充分发挥中小微企业和服务业吸纳就业作用。 要加强各类政策统筹协调。强化宏观…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "01版：要闻",
+   "section_no": "第01版",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章（社论）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195801.html",
+   "text_len": 1766,
+   "geometry": {
+    "x1": 3,
+    "y1": 389,
+    "x2": 194,
+    "y2": 570,
+    "left": 0.0076,
+    "top": 0.6825,
+    "right": 0.4899,
+    "bottom": 1.0,
+    "index": 2,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6%，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "01版：要闻",
+   "section_no": "第01版",
+   "title": "适应新形势，更好担负职责和使命",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195802.html",
+   "text_len": 1371,
+   "geometry": {
+    "x1": 205,
+    "y1": 389,
+    "x2": 396,
+    "y2": 570,
+    "left": 0.5177,
+    "top": 0.6825,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 3,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…开发周期超过6年，斩获多项国际游戏大奖……这些叫得响、传得开的文化产品，都是远离浮躁、呕心沥血铸就的。 今天，随着时代发展特别是互联网普及、人工智能大量应用，文艺创作主体更加多元、方式更加灵活。参与者越多，手段越先进，越要防止心浮气躁、粗制滥造。 广大文艺工作者静下心、沉住气，从人民火热…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "02版：要闻",
+   "section_no": "第02版",
+   "title": "推动经济持续向新向优向好发展（谈体会 话落实）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195804.html",
+   "text_len": 1987,
+   "geometry": {
+    "x1": 308,
+    "y1": 29,
+    "x2": 396,
+    "y2": 571,
+    "left": 0.7778,
+    "top": 0.0508,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 1,
+    "total": 5,
+    "basis": "area"
+   },
+   "snippets": [
+    "…将锐意进取、攻坚克难，自觉把思想和行动统一到总书记重要讲话精神和党中央决策部署上来，不断打开改革发展新天地。 阴和俊表示，科技部将牢牢抓住以人工智能为代表的新一轮科技革命和产业变革历史机遇，部署实施新一批国家科技重大专项和重点专项，努力抢占科技和产业发展制高点。强化科技创新支撑引领作用，…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "03版：要闻",
+   "section_no": "第03版",
+   "title": "从开放市场、融入世界到赋能全球",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195808.html",
+   "text_len": 2747,
+   "geometry": {
+    "x1": 3,
+    "y1": 30,
+    "x2": 261,
+    "y2": 291,
+    "left": 0.0076,
+    "top": 0.0525,
+    "right": 0.6591,
+    "bottom": 0.5096,
+    "index": 1,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…2月刊推出“中国奇迹”专题，回望中国“入世”25年来的发展历程：从“世界工厂”到街头可见的配送机器人和自动驾驶电动车，从热火朝天的科技发展到人工智能时代，如今置身中国，“像造访另一颗星球”。 加入世贸组织是中国对外开放的里程碑。25年来，中国交出一份举世瞩目的经贸答卷：经济总量从世界第六…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "03版：要闻",
+   "section_no": "第03版",
+   "title": "王毅分别同法国外长、慕安会主席会谈会见",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195810.html",
+   "text_len": 426,
+   "geometry": {
+    "x1": 3,
+    "y1": 301,
+    "x2": 95,
+    "y2": 409,
+    "left": 0.0076,
+    "top": 0.5271,
+    "right": 0.2399,
+    "bottom": 0.7163,
+    "index": 3,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…全球治理体系、解决全球面临的各种赤字作出贡献。 伊辛格表示，期待中方继续积极参与慕安会，为推动重建国际秩序和各国相互信任、解决地区冲突、应对人工智能挑战等提供中国智慧和解决之道。"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "03版：要闻",
+   "section_no": "第03版",
+   "title": "“中国与APEC实现了互利共赢”（APEC中国年：开放 创新 合作）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195811.html",
+   "text_len": 1060,
+   "geometry": {
+    "x1": 106,
+    "y1": 301,
+    "x2": 287,
+    "y2": 447,
+    "left": 0.2677,
+    "top": 0.5271,
+    "right": 0.7247,
+    "bottom": 0.7828,
+    "index": 4,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…次到访深圳，在他看来，深圳是中国最具改革开放精神、最具现代化面貌的城市之一，每次访问都能感受到这座城市的强劲发展活力。深圳也是中国数字经济、人工智能、绿色转型等新兴领域的主要汇集地之一，具有很强的代表性。 11月19日下午，中俄美元首会晤，围绕“维护世界和平，促进大国关系战略稳定”主题进…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "03版：要闻",
+   "section_no": "第03版",
+   "title": "不断丰富中尼战略伙伴关系内涵（大使随笔）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195812.html",
+   "text_len": 1333,
+   "geometry": {
+    "x1": 297,
+    "y1": 301,
+    "x2": 396,
+    "y2": 571,
+    "left": 0.75,
+    "top": 0.5271,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 5,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…一个中国原则，支持中国实现国家统一，反对任何形式的“台独”，热烈响应人类命运共同体理念，积极支持和参与四大全球倡议，先后成为国际调解院和世界人工智能合作组织创始成员国。中尼关系为全球南方团结自强汇聚合力。 和平是中尼的共同追求。双方坚持尊重国家主权和领土完整，支持彼此自主选择符合本国国情…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "04版：要闻",
+   "section_no": "第04版",
+   "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章（社论）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195821.html",
+   "text_len": 1766,
+   "geometry": {
+    "x1": 315,
+    "y1": 411,
+    "x2": 396,
+    "y2": 476,
+    "left": 0.7955,
+    "top": 0.7198,
+    "right": 1.0,
+    "bottom": 0.8336,
+    "index": 5,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "…障持续筑牢，社会大局保持稳定，实现了“十五五”良好开局。 从经济数据看，今年前三季度我国经济增长4.6%，在全球主要经济体中继续保持领先。从人工智能赋能千行百业，到外贸进出口快速增长，再到粮食安全、能源资源安全得到有力保障，我国经济稳健前行，动能向新、结构向优态势更趋明显，交出了举世瞩目…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "04版：要闻",
+   "section_no": "第04版",
+   "title": "适应新形势，更好担负职责和使命",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195822.html",
+   "text_len": 1371,
+   "geometry": {
+    "x1": 315,
+    "y1": 487,
+    "x2": 396,
+    "y2": 538,
+    "left": 0.7955,
+    "top": 0.8529,
+    "right": 1.0,
+    "bottom": 0.9422,
+    "index": 6,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "…开发周期超过6年，斩获多项国际游戏大奖……这些叫得响、传得开的文化产品，都是远离浮躁、呕心沥血铸就的。 今天，随着时代发展特别是互联网普及、人工智能大量应用，文艺创作主体更加多元、方式更加灵活。参与者越多，手段越先进，越要防止心浮气躁、粗制滥造。 广大文艺工作者静下心、沉住气，从人民火热…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "05版：评论",
+   "section_no": "第05版",
+   "title": "办好“敞开门”的教育（评论员观察）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195826.html",
+   "text_len": 1297,
+   "geometry": {
+    "x1": 4,
+    "y1": 206,
+    "x2": 280,
+    "y2": 335,
+    "left": 0.0101,
+    "top": 0.3608,
+    "right": 0.7071,
+    "bottom": 0.5867,
+    "index": 3,
+    "total": 7,
+    "basis": "area"
+   },
+   "snippets": [
+    "…践所灯火通明，学员跟着非遗老师裁布、拼贴，宋锦在冰箱贴中焕发新意。 浙江杭州，党群服务中心在夜幕降临后切换到“学习模式”，青年夜校里，AI（人工智能）编程、钩织等课程普惠开放。 屏幕前，一堂堂好课，正磨平知识获取的门槛。国图公开课，点开网站就能浏览，不用注册、无须登录、周末开课、永久在线…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "09版：理论",
+   "section_no": "第09版",
+   "title": "增强新时代廉洁文化建设针对性有效性（学习贯彻党的二十届五中全会精神）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195842.html",
+   "text_len": 4670,
+   "geometry": {
+    "x1": 3,
+    "y1": 30,
+    "x2": 396,
+    "y2": 316,
+    "left": 0.0076,
+    "top": 0.0525,
+    "right": 1.0,
+    "bottom": 0.5534,
+    "index": 1,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…大党自我革命新境界，为加强廉洁文化建设创造了积极健康的政治环境和社会氛围。随着信息化智能化时代的到来，新一轮科技革命和产业变革加速突破，全球人工智能技术创新进入前所未有的活跃期，在更广范围推动思想、文化、信息传播和共享，为实现廉洁文化宣传教育精准滴灌带来了巨大的时代机遇；与此同时，大数据…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "09版：理论",
+   "section_no": "第09版",
+   "title": "体制机制创新为新质生产力发展注入持续动力（专题深思）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195843.html",
+   "text_len": 3085,
+   "geometry": {
+    "x1": 3,
+    "y1": 326,
+    "x2": 308,
+    "y2": 571,
+    "left": 0.0076,
+    "top": 0.5709,
+    "right": 0.7778,
+    "bottom": 1.0,
+    "index": 2,
+    "total": 3,
+    "basis": "area"
+   },
+   "snippets": [
+    "…可根据企业、科研团队的资源禀赋、科研条件等加强新领域新赛道制度供给，推动技术开发、转让、许可等；又如，找准细分领域，完善推动新一代信息技术、人工智能等战略性产业发展政策和治理体系，大力推动人工智能在各行业应用，等等。 统筹推进教育科技人才体制机制一体改革。围绕畅通教育、科技、人才的良性循…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "14版：国际",
+   "section_no": "第14版",
+   "title": "以高水平开放推动共赢发展（权威论坛）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195861.html",
+   "text_len": 2445,
+   "geometry": {
+    "x1": 3,
+    "y1": 25,
+    "x2": 394,
+    "y2": 571,
+    "left": 0.0076,
+    "top": 0.0438,
+    "right": 0.9949,
+    "bottom": 1.0,
+    "index": 1,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…心部件供给安全。不断提高风险管理能力，维护资源能源安全、金融安全、数据安全。提高运用国际规则维护中国发展权益能力，保护中国海外资产安全。加强人工智能治理国际合作。 四是主动塑造合作共赢的国际环境。坚定维护以世贸组织为核心的多边贸易体制，积极参与世贸组织改革，推动建设开放型世界经济。推进高…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "16版：广告",
+   "section_no": "第16版",
+   "title": "宁波：改革改到卡点上 成效写进民生里",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195867.html",
+   "text_len": 2914,
+   "geometry": {
+    "x1": 3,
+    "y1": 21,
+    "x2": 396,
+    "y2": 571,
+    "left": 0.0076,
+    "top": 0.0368,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 1,
+    "total": 1,
+    "basis": "area"
+   },
+   "snippets": [
+    "…首创到全国实施，这项改革是宁波打造“营商环境最优市”的生动实践。改革，是宁波破难题、增动能、惠民生的关键抓手。2026年以来，宁波新获批国家人工智能应用中试基地（制造领域石化化工方向），入选国家服务贸易创新发展示范区创建名单，获得2026年度中央财政支持实施城市更新行动，开展多项省级以上…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "17版：健康",
+   "section_no": "第17版",
+   "title": "让群众能就近看得上病、看得好病（健康焦点）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195869.html",
+   "text_len": 3629,
+   "geometry": {
+    "x1": 3,
+    "y1": 144,
+    "x2": 396,
+    "y2": 453,
+    "left": 0.0076,
+    "top": 0.2526,
+    "right": 1.0,
+    "bottom": 0.7947,
+    "index": 2,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…，均已第一时间启动预警转诊流程，为患者争取到宝贵的救治时间。 “下一步，我们将持续优化‘心电一张网’运行机制，完善基层急救多方联动模式，推进人工智能辅助诊断等技术应用，健全心电数据质量控制、考核评价与随访管理闭环，以更加精准、高效、专业的服务，全方位守护群众生命健康。”运城市卫生健康委员…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "18版：新农村",
+   "section_no": "第18版",
+   "title": "2026年流行语里的中国经济新动能（每周经济评论）",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195872.html",
+   "text_len": 1129,
+   "geometry": {
+    "x1": 3,
+    "y1": 26,
+    "x2": 396,
+    "y2": 130,
+    "left": 0.0076,
+    "top": 0.0455,
+    "right": 1.0,
+    "bottom": 0.2277,
+    "index": 1,
+    "total": 4,
+    "basis": "area"
+   },
+   "snippets": [
+    "…动能之新。词元位居2026年流行语首位，绝非偶然。小词元，大价值，技术“含新量”里更有发展“含金量”。作为智能时代的基本计量单位之一，词元为人工智能服务的计量、定价、交易和结算提供统一标尺。从“东数西算”工程落地生根，到“双11”Token以独立品类在多个电商平台上架，算力产业正与千行百…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "20版：副刊",
+   "section_no": "第20版",
+   "title": "整理“石头”",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195880.html",
+   "text_len": 1295,
+   "geometry": {
+    "x1": 6,
+    "y1": 140,
+    "x2": 130,
+    "y2": 354,
+    "left": 0.0153,
+    "top": 0.2509,
+    "right": 0.3316,
+    "bottom": 0.6344,
+    "index": 4,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…浪潮涌来的今天，在这个虚拟世界反向改造现实世界的时代，有人觉得当下文学的边界在模糊，甚至有人想用算法替代原创。我始终认为，原创是写作的底线。人工智能可以模仿辞藻，却复制不了一个写作者在山野间走过的路，复制不了人与人对视时的震颤，复制不了在时代现场里沉淀出的思索。我们写石头，写山河，写烟火…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "20版：副刊",
+   "section_no": "第20版",
+   "title": "从现实出发，向星辰落笔",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195883.html",
+   "text_len": 1317,
+   "geometry": {
+    "x1": 240,
+    "y1": 330,
+    "x2": 392,
+    "y2": 558,
+    "left": 0.6122,
+    "top": 0.5914,
+    "right": 1.0,
+    "bottom": 1.0,
+    "index": 8,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "…实践表明，只靠新奇题材与创意，创作很容易走向枯竭，脱离生活的科研故事也缺乏感染力。 真正的好故事，生发于契合时代精神的生活体验。当今世界，以人工智能、数字技术、生物技术为代表的高新技术日新月异，深刻塑造社会结构与个体生活。它们让生活更加丰富美好，让人们感受科学的神奇绚丽，而发展过程中出现…"
+   ],
+   "matched": [
+    "人工智能"
+   ]
+  },
+  {
+   "paper": "人民日报",
+   "date": "2026-12-11",
+   "section": "20版：副刊",
+   "section_no": "第20版",
+   "title": "本版责编：张 健 张珊珊 周舒艺 马 涌 程 红",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195885.html",
+   "text_len": 74,
+   "geometry": {
+    "x1": 141,
+    "y1": 306,
+    "x2": 385,
+    "y2": 558,
+    "left": 0.3597,
+    "top": 0.5484,
+    "right": 0.9821,
+    "bottom": 1.0,
+    "index": 6,
+    "total": 9,
+    "basis": "area"
+   },
+   "snippets": [
+    "… 涌 程 红 本版邮箱：dadi@peopledaily.cn 版式设计：汪哲平 欢迎广大读者来稿。来稿要求为原创首发，非一稿多投，非AI（人工智能）创作或编辑。"
    ],
    "matched": [
     "人工智能"
